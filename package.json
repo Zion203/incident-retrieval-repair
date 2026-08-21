@@ -1,0 +1,12 @@
+{
+  "name": "incident-retrieval-repair",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Retrieval schema repair for the incident-management platform",
+  "scripts": {
+    "db:up": "docker run --name incident-pg -e POSTGRES_PASSWORD=postgres -p 5432:5432 -d pgvector/pgvector:pg16",
+    "db:reset": "node scripts/db-reset.js",
+    "test": "node scripts/run-tests.js"
+  },
+  "license": "MIT"
+}
